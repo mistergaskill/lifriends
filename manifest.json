@@ -1,0 +1,15 @@
+{
+    "manifest_version": 2,
+    "name": "LiFriends",
+    "version": "1.0",
+    "description": "A simple Chrome extension that filters LinkedIn posts to show only first-degree connections.",
+    "permissions": [
+        "activeTab"
+    ],
+    "content_scripts": [
+        {
+            "matches": ["https://www.linkedin.com/feed/*"],
+            "js": ["content.js"]
+        }
+    ]
+}
